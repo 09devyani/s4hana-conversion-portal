@@ -3,7 +3,7 @@
 One portal for tracking an SAP S/4HANA conversion project, with progress, migration and
 cutover dashboards under a single URL.
 
-> **Note:** Built at Bristlecone for client GROWMARK. The code and project data belong to
+> **Note:** Built at Bristlecone for client US Agribussiness. The code and project data belong to
 > the company and the client, so this repository describes the project only.
 
 ---
